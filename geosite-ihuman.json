@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "hongen.com",
+        "ihuman.com"
+      ],
+      "domain_suffix": [
+        "hongen.com",
+        "ihuman.com"
+      ]
+    }
+  ]
+}
