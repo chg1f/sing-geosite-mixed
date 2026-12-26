@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "alipan.com",
+        "aliyundrive.cloud",
+        "aliyundrive.com",
+        "aliyundrive.net",
+        "yunpan.aliyun.com"
+      ],
+      "domain_suffix": [
+        "alipan.com",
+        "aliyundrive.cloud",
+        "aliyundrive.com",
+        "aliyundrive.net",
+        "yunpan.aliyun.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "bjyouth.gov.cn",
+        "bjyouth.net",
+        "sqqnh.cn",
+        "sqqnh.org"
+      ],
+      "domain_suffix": [
+        "bjyouth.gov.cn",
+        "bjyouth.net",
+        "sqqnh.cn",
+        "sqqnh.org"
+      ]
+    }
+  ]
+}

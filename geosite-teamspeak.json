@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "myteamspeak.com",
+        "teamspeak-services.com",
+        "teamspeak.com"
+      ],
+      "domain_suffix": [
+        "myteamspeak.com",
+        "teamspeak-services.com",
+        "teamspeak.com"
+      ]
+    }
+  ]
+}

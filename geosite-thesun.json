@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "dreamteamfc.com",
+        "page3.com",
+        "sunbingo.co.uk",
+        "talksport.com",
+        "thescottishsun.co.uk",
+        "thesun.co.uk",
+        "thesun.ie"
+      ],
+      "domain_suffix": [
+        "dreamteamfc.com",
+        "page3.com",
+        "sunbingo.co.uk",
+        "talksport.com",
+        "thescottishsun.co.uk",
+        "thesun.co.uk",
+        "thesun.ie"
+      ]
+    }
+  ]
+}
