@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "yadro.com",
+        "yadrocom.ru"
+      ],
+      "domain_suffix": [
+        "yadro.com",
+        "yadrocom.ru"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "graph-fallback.instagram.com",
+        "graph.instagram.com"
+      ],
+      "domain_suffix": [
+        "graph-fallback.instagram.com",
+        "graph.instagram.com"
+      ]
+    }
+  ]
+}

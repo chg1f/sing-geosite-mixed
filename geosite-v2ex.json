@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "v2ex.co",
+        "v2ex.com",
+        "v2ex.pro"
+      ],
+      "domain_suffix": [
+        "v2ex.co",
+        "v2ex.com",
+        "v2ex.pro"
+      ]
+    }
+  ]
+}

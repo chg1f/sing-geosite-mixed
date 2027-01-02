@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "reg.cloud",
+        "reg.com",
+        "reg.ru",
+        "regprivate.ru"
+      ],
+      "domain_suffix": [
+        "reg.cloud",
+        "reg.com",
+        "reg.ru",
+        "regprivate.ru"
+      ]
+    }
+  ]
+}

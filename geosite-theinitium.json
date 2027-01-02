@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "init.shop",
+        "theinitium.com"
+      ],
+      "domain_suffix": [
+        "init.shop",
+        "theinitium.com"
+      ]
+    }
+  ]
+}

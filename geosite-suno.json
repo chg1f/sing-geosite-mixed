@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "suno.ai",
+        "suno.com"
+      ],
+      "domain_suffix": [
+        "suno.ai",
+        "suno.com"
+      ]
+    }
+  ]
+}

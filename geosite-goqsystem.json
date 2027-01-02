@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "goq.co.jp",
+        "goqsystem.com"
+      ],
+      "domain_suffix": [
+        "goq.co.jp",
+        "goqsystem.com"
+      ]
+    }
+  ]
+}
